@@ -1,0 +1,14 @@
+#!/bin/sh
+# XFCE session for the Pelish TigerVNC desktop.
+# install.sh copies this to ~/.vnc/xstartup.
+
+unset SESSION_MANAGER
+unset DBUS_SESSION_BUS_ADDRESS
+export XDG_SESSION_TYPE=x11
+export XDG_CURRENT_DESKTOP=XFCE
+export XDG_SESSION_DESKTOP=xfce
+
+if [ -x /usr/bin/dbus-launch ]; then
+  exec dbus-launch --exit-with-session startxfce4
+fi
+exec startxfce4

@@ -1,0 +1,20 @@
+# Local Python environment and build cache
+.venv/
+__pycache__/
+*.py[cod]
+build/
+
+# Secrets and machine-local state
+config.json
+settings.json
+known_hosts
+**/known_hosts
+last-error.txt
+*.rdp
+*.iso
+**/.vnc/passwd
+**/*vncpass*
+*.spec.bak
+
+# Optional vendored toolchain that is not part of the app
+vendor/tcc/

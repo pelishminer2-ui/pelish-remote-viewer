@@ -1,0 +1,5 @@
+# Ubuntu scripts must stay Unix line endings. Windows checkout must not rewrite them.
+ubuntu_host/** text eol=lf
+release/Ubtuntu/** text eol=lf
+*.sh text eol=lf
+*.service text eol=lf

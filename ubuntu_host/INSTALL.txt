@@ -1,0 +1,18 @@
+Pelish Remote Viewer installs Ubuntu for you.
+
+1. On a new Ubuntu Server install, check "Install OpenSSH server" on the installer screen and reboot.
+2. On Windows, open Pelish Remote Viewer.
+3. Enter the Ubuntu address, username, and password.
+4. Click Set up Ubuntu once.
+5. Click Terminal or Desktop.
+
+You do not copy this folder onto Ubuntu and you do not paste commands.
+Set up Ubuntu uploads these files and runs them:
+
+  install.sh
+  xstartup
+  pelish-vnc.sh
+  pelish-vnc.service
+  pelish-connect.sh
+
+That installs OpenSSH if it is missing, turns SSH on, installs TigerVNC and XFCE, sets the desktop password to the password you typed, and starts the desktop on boot. The firewall is opened for the terminal and the desktop when ufw is installed.
